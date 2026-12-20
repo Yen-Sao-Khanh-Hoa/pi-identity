@@ -1,0 +1,9 @@
+{
+  "domain": "pi_identity",
+  "name": "Pi identity",
+  "version": "1.0.0",
+  "documentation": "",
+  "dependencies": [],
+  "codeowners": [],
+  "config_flow": true
+}

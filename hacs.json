@@ -1,0 +1,5 @@
+{
+  "name": "Pi identity",
+  "content_in_root": true,
+  "homeassistant": "2026.1.0"
+}
